@@ -1,0 +1,18 @@
+[package]
+name = "reconcile-store"
+description = "Thread-safe in-memory identity store for reconcile-core"
+documentation = "https://docs.rs/reconcile-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+reconcile-core = { version = "0.1.0", path = "../reconcile-core" }
+tokio.workspace = true
+
+[dev-dependencies]
+tokio.workspace = true
+
+[lints]
+workspace = true

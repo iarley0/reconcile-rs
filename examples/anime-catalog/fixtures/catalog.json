@@ -1,0 +1,13 @@
+[
+  {"provider":"tmdb","id":"1429","title":"Attack on Titan","year":2013,"studio":"Wit Studio","franchise":"attack-on-titan","genres":["Action","Drama"],"known_links":[],"relation":"exact"},
+  {"provider":"mal","id":"16498","title":"Shingeki no Kyojin","year":2013,"studio":"Wit Studio","franchise":"attack-on-titan","genres":["Action","Drama"],"known_links":[{"provider":"tmdb","id":"1429"}],"relation":"exact"},
+  {"provider":"mal","id":"25777","title":"Shingeki no Kyojin Season 2","year":2017,"studio":"Wit Studio","franchise":"attack-on-titan","genres":["Action"],"known_links":[{"provider":"tmdb","id":"1429"}],"relation":"part_of","season":2},
+  {"provider":"anilist","id":"16498","title":"Attack on Titan","year":2013,"studio":"Wit Studio","franchise":"attack-on-titan","genres":["Drama","Fantasy"],"known_links":[{"provider":"mal","id":"16498"}],"relation":"exact"},
+  {"provider":"mal","id":"31964","title":"Boku no Hero Academia","year":2016,"studio":"Bones","franchise":"my-hero-academia","genres":["Action","Comedy"],"known_links":[],"relation":"exact"},
+  {"provider":"anilist","id":"21459","title":"My Hero Academia","year":2016,"studio":"Bones","franchise":"my-hero-academia","genres":["Action","Superhero"],"known_links":[],"relation":"exact"},
+  {"provider":"tmdb","id":"209867","title":"Frieren: Beyond Journey's End","year":2023,"studio":"Madhouse","franchise":"frieren","genres":["Adventure","Fantasy"],"known_links":[],"relation":"exact"},
+  {"provider":"tmdb","id":"120089","title":"Spy x Family","year":2022,"studio":"Wit Studio","franchise":"spy-family","genres":["Comedy","Action"],"known_links":[],"relation":"exact"},
+  {"provider":"anilist","id":"121","title":"Fullmetal Alchemist","year":2003,"studio":"Bones","franchise":"fullmetal-alchemist","genres":["Adventure","Drama"],"known_links":[],"relation":"seed"},
+  {"provider":"anilist","id":"5114","title":"Fullmetal Alchemist: Brotherhood","year":2009,"studio":"Bones","franchise":"fullmetal-alchemist","genres":["Adventure","Drama"],"known_links":[],"relation":"seed"},
+  {"provider":"mal","id":"121","title":"Fullmetal Alchemist","year":2003,"studio":"Bones","franchise":"fullmetal-alchemist","genres":["Adventure"],"known_links":[],"relation":"exact"}
+]

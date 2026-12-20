@@ -1,0 +1,19 @@
+[package]
+name = "anime-catalog"
+description = "Offline multi-source anime reconciliation example"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+anyhow = "1"
+reconcile-core = { path = "../../crates/reconcile-core" }
+reconcile-matchers = { path = "../../crates/reconcile-matchers" }
+reconcile-store = { path = "../../crates/reconcile-store" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio.workspace = true
+
+[lints]
+workspace = true

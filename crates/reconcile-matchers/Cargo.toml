@@ -1,0 +1,17 @@
+[package]
+name = "reconcile-matchers"
+description = "Composable text and numeric matchers for reconcile-core"
+documentation = "https://docs.rs/reconcile-matchers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+reconcile-core = { version = "0.1.0", path = "../reconcile-core" }
+strsim.workspace = true
+thiserror.workspace = true
+unicode-normalization.workspace = true
+
+[lints]
+workspace = true
